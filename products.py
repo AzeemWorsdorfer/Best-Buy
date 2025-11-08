@@ -70,7 +70,7 @@ class Product:
         """
         Prints a string representation of the product's details.
         """
-        print(f"{self.name}, Price: {self.price}, Quantity: {self.quantity}")
+        print(f"{self.name}, Price: ${self.price}, Quantity: {self.quantity}")
 
     def buy(self, quantity) -> float:
         """
